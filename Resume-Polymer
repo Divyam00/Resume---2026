@@ -40,7 +40,7 @@
 % One bullet style for the whole document
 \newlist{bullets}{itemize}{1}
 \setlist[bullets]{
-  label=\textbullet,
+  label=\textendash,
   leftmargin=0.32in,
   labelsep=0.5em,
   topsep=2pt,
@@ -69,7 +69,7 @@
 %---------- HEADING ----------
 \begin{center}
   {\Huge\scshape Divyam Savaliya}\\[5pt]
-  Process Engineer (EPC Projects)\\[4pt]
+  Process Engineer (EPC Projects - Petrochemicals \& Chemicals )\\[4pt]
   \small
   \faMapMarker*~Bengaluru, KA \quad
   \href{tel:+918460319976}{\faPhone*~+91 84603 19976} \quad
@@ -95,7 +95,7 @@
   \item Execute process engineering for upstream Oil \& Gas production and gas processing facilities, covering process design, calculations, equipment sizing, and technical evaluations.
   \item Develop and review Process Design Basis documents, Heat \& Material Balances (HMBs), PFDs, UFDs, process datasheets, line lists, and engineering specifications.
   \item Perform process design, sizing, and hydraulic calculations for separators, gas treatment systems, heat exchangers, pumps, compressors, columns, and associated process systems.
-  \item Conduct process studies and simulations for gas separation, dehydration, sweetening, condensate stabilization, and produced water handling using Aspen HYSYS and Aspen Plus.
+ \item Studied polyethylene polymerisation processes, including ethylene conversion, catalyst-based polymerisation reactions, comonomer incorporation, and operating conditions for HDPE and LLDPE production.
   \item Perform thermal design and rating of heat exchangers, condensers, and reboilers using Aspen EDR and HTRI.
   \item Execute process safety studies, including PSV sizing, relief load estimation, depressurization and blowdown calculations, and flare system evaluation as per API 520/521.
   \item Prepare engineering calculations, specifications, and datasheets, coordinating with multidisciplinary teams, clients, and vendors to resolve technical queries and ensure design compliance.
@@ -107,16 +107,16 @@
   \item Executed FEED and Basic Engineering for Oil \& Gas projects, covering process design, simulation, hydraulics, equipment sizing, and flow assurance.
   \item Prepared PFDs, P\&IDs, Heat \& Material Balances, equipment datasheets, line sizing, and utility summaries.
   \item Performed process simulation and equipment sizing for separators, pumps, reactors, columns, and heat exchangers using Aspen HYSYS and Aspen Plus.
-  \item Conducted OLGA-based multiphase flow assurance studies, assessing slugging, hydrate formation, and wax formation under varying operating conditions.
-  \item Performed hydraulic, relief, blowdown, and flare studies, including pressure drop, backpressure, and relief load calculations as per API 521.
+  \item Conducted OLGA-based multiphase flow assurance studies, assessing slugging, hydrate formation, and wax formation under varying operating conditions scenarios and operating conditions and Terrain induce dynamics in flowlines .
+  \item Performed hydraulic, relief, blowdown, and flare studies, including pressure drop, backpressure, and relief load calculations as per API 521 Using FlareNet/Flare system Analyzer. Along with Dispersion and Radiation studies using FlareSim.
   \item Participated in HAZOP and risk assessment studies to support process safety and design integrity.
 \end{bullets}
 
 \entry{Aarti Industries Ltd.}{May 2022 -- April 2025}
   {Process Technical Engineer (Greenfield and Brownfield Projects)}{Vapi, Gujarat, India}
 \begin{bullets}
-  \item Supported greenfield and brownfield projects from feasibility, Basic Engineering Package (BEP)/FEED, and cost estimation through to commissioning and startup documentation.
-  \item Performed process design, simulation, equipment sizing and rating, and hydraulic and control valve calculations using Aspen Plus, Aspen HYSYS, Aspen EDR, and HTRI.
+  \item Supported greenfield and brownfield projects from Concept Preparation, feasibility, Basic Engineering Package (BEP)/FEED, Detail Engineering and cost estimation through to commissioning and startup.
+  \item Performed process design, simulation, equipment designing, sizing and rating, and perform hydraulics using Aspen Plus, Aspen HYSYS, Korf Aspen EDR, and HTRI.
 \end{bullets}
 
 %----------- CERTIFICATIONS -----------
@@ -135,27 +135,24 @@
 \begin{bullets}
   \item \textbf{Process Simulation:} Aspen HYSYS, Aspen Plus, PRO/II
   \item \textbf{Heat Exchanger Design and Rating:} Aspen EDR, HTRI
+  \item \textbf{Line \& Complex loop Hydraulics:} AFT - Fathom, Korf, Pipenet (Fire)
   \item \textbf{Flare Network and Dispersion Studies:} Flare System Analyzer, UniSim Flare, SLB FlareSim
-  \item \textbf{Flow Assurance:} OLGA, Aspen HYSYS
+
 \end{bullets}
 
 %----------- EPC PROJECTS -----------
 \needspace{12\baselineskip}
-\section{Project Experience: EPC (Oil \& Gas, Petrochemicals, Recycling)}
+\section{Project Experience: EPC (Oil \& Gas, Petrochemicals)}
 
 \company{Tecnicas Reunidas Engineers India (TR)}{March 2026 -- Present}
   {Process Engineer (EPC)}{Bengaluru, Karnataka, India}
 
 % To add the client name, replace the subtitle with "Client: <name>"
-\entry{Infinite Loop Europe Project}{December 2026 -- Present}
-  {Large-Scale Plastics Recycling}{Germany}
+\entry{Infinite Loop Europe Project (Polypropylene Plant)}{December 2026 -- Present}
+  {Client: Loop Industries GMBH}{Schwarzheide, Germany}
 \begin{bullets}
-  \item Contribute to process engineering activities for a large-scale plastics recycling project in Europe, supporting the development of process design and engineering deliverables.
-  \item Support the preparation and review of Process Flow Diagrams (PFDs), P\&IDs, process descriptions, and process engineering documentation.
-  \item Perform process engineering calculations and review operating parameters to support process design, equipment selection, and system performance requirements.
-  \item Support process equipment engineering, including process datasheet preparation, equipment sizing inputs, and technical evaluation of vendor documentation.
-  \item Coordinate with multidisciplinary engineering teams to address process interfaces, technical queries, and design requirements throughout the engineering phase.
-  \item Participate in engineering reviews and incorporate technical comments to ensure consistency with project specifications, process requirements, and applicable design standards.
+  \item Involved in pre-project engineering activities, reviewing FEED and technology licensor documents to assess process design requirements and engineering deliverables.
+  \item Review process engineering documents, identify technical gaps and provide engineering comments and Technical Queries (TQs) to address design clarifications and ensure alignment with project requirements.
 \end{bullets}
 
 \entry{Silleno Polyethylene Project}{March 2026 -- November 2026}
@@ -194,6 +191,12 @@
   \item Conducted technical feasibility assessments and supported scale-up evaluation for pilot-to-commercial deployment.
 \end{bullets}
 
+\entry{Oil Custody Transfer Terminal \& LACT Unit (ExxonMobil)}{April 2025 -- October 2025}
+  {Client: ExxonMobil-led Esso Exploration and Production Chad Inc. (EEPCI)}{Doba Basin, Chad}
+\begin{bullets}
+  \item Performed process equipment sizing and hydraulic calculations using Aspen HYSYS and OLGA, and developed and reviewed PFDs, P\&IDs and process datasheets.
+  \item Executed process design activities for Lease Automatic Custody Transfer (LACT) systems in accordance with ExxonMobil standards and project specifications.
+\end{bullets}
 %----------- CHEMICAL PROJECTS -----------
 \needspace{12\baselineskip}
 \section{Project Experience: Chemicals (Greenfield and Brownfield)}
