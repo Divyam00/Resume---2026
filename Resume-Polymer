@@ -1,0 +1,250 @@
+%-------------------------
+% Resume - Divyam Savaliya
+% Based on Jake Gutierrez's template
+% Compile with pdfLaTeX
+%-------------------------
+
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{fontawesome5}
+\usepackage{enumitem}
+\usepackage{needspace}
+\usepackage[hidelinks]{hyperref}
+\usepackage[english]{babel}
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+\pagestyle{empty}
+
+% Margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+% Section style
+\titleformat{\section}{\scshape\raggedright\large}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{9pt}{4pt}
+
+%-------------------------
+% One bullet style for the whole document
+\newlist{bullets}{itemize}{1}
+\setlist[bullets]{
+  label=\textbullet,
+  leftmargin=0.32in,
+  labelsep=0.5em,
+  topsep=2pt,
+  partopsep=0pt,
+  parsep=0pt,
+  itemsep=1pt,
+  before=\small
+}
+
+% Entry heading: {title}{dates}{subtitle}{location}
+\newcommand{\entryBlock}[4]{%
+  \par\addvspace{5pt}%
+  \hspace*{0.12in}%
+  \begin{tabular*}{\dimexpr\textwidth-0.12in\relax}[t]{@{}l@{\extracolsep{\fill}}r@{}}
+    #1 & #2 \\
+    \textit{\small #3} & \textit{\small #4}
+  \end{tabular*}\par\nopagebreak
+}
+\newcommand{\entry}[4]{\needspace{4\baselineskip}\entryBlock{\textbf{#1}}{#2}{#3}{#4}}
+% Company heading used inside the project sections
+\newcommand{\company}[4]{\needspace{8\baselineskip}\entryBlock{\textbf{\large #1}}{\textbf{#2}}{#3}{#4}}
+
+%-------------------------------------------
+\begin{document}
+
+%---------- HEADING ----------
+\begin{center}
+  {\Huge\scshape Divyam Savaliya}\\[5pt]
+  Process Engineer (EPC Projects)\\[4pt]
+  \small
+  \faMapMarker*~Bengaluru, KA \quad
+  \href{tel:+918460319976}{\faPhone*~+91 84603 19976} \quad
+  \href{mailto:savaliyadivyam007@gmail.com}{\faEnvelope~savaliyadivyam007@gmail.com} \quad
+  \href{https://www.linkedin.com/in/divyamsavaliya/}{\faLinkedin~linkedin.com/in/divyamsavaliya}
+\end{center}
+
+%----------- EDUCATION -----------
+\section{Education}
+
+\entry{Dharmsinh Desai University, Nadiad}{2019 -- 2022}
+  {B.Tech in Chemical Engineering}{CPI: 8.54}
+
+\entry{Gujarat Technological University, Ahmedabad}{2016 -- 2019}
+  {Diploma in Chemical Engineering}{CPI: 9.15}
+
+%----------- EXPERIENCE -----------
+\section{Professional Experience}
+
+\entry{Tecnicas Reunidas Engineers India (TR)}{March 2026 -- Present}
+  {Process Engineer (EPC)}{Bengaluru, Karnataka, India}
+\begin{bullets}
+  \item Execute process engineering for upstream Oil \& Gas production and gas processing facilities, covering process design, calculations, equipment sizing, and technical evaluations.
+  \item Develop and review Process Design Basis documents, Heat \& Material Balances (HMBs), PFDs, UFDs, process datasheets, line lists, and engineering specifications.
+  \item Perform process design, sizing, and hydraulic calculations for separators, gas treatment systems, heat exchangers, pumps, compressors, columns, and associated process systems.
+  \item Conduct process studies and simulations for gas separation, dehydration, sweetening, condensate stabilization, and produced water handling using Aspen HYSYS and Aspen Plus.
+  \item Perform thermal design and rating of heat exchangers, condensers, and reboilers using Aspen EDR and HTRI.
+  \item Execute process safety studies, including PSV sizing, relief load estimation, depressurization and blowdown calculations, and flare system evaluation as per API 520/521.
+  \item Prepare engineering calculations, specifications, and datasheets, coordinating with multidisciplinary teams, clients, and vendors to resolve technical queries and ensure design compliance.
+\end{bullets}
+
+\entry{Utthunga Technologies}{April 2025 -- March 2026}
+  {Process Engineer (EPC)}{Bengaluru, Karnataka, India}
+\begin{bullets}
+  \item Executed FEED and Basic Engineering for Oil \& Gas projects, covering process design, simulation, hydraulics, equipment sizing, and flow assurance.
+  \item Prepared PFDs, P\&IDs, Heat \& Material Balances, equipment datasheets, line sizing, and utility summaries.
+  \item Performed process simulation and equipment sizing for separators, pumps, reactors, columns, and heat exchangers using Aspen HYSYS and Aspen Plus.
+  \item Conducted OLGA-based multiphase flow assurance studies, assessing slugging, hydrate formation, and wax formation under varying operating conditions.
+  \item Performed hydraulic, relief, blowdown, and flare studies, including pressure drop, backpressure, and relief load calculations as per API 521.
+  \item Participated in HAZOP and risk assessment studies to support process safety and design integrity.
+\end{bullets}
+
+\entry{Aarti Industries Ltd.}{May 2022 -- April 2025}
+  {Process Technical Engineer (Greenfield and Brownfield Projects)}{Vapi, Gujarat, India}
+\begin{bullets}
+  \item Supported greenfield and brownfield projects from feasibility, Basic Engineering Package (BEP)/FEED, and cost estimation through to commissioning and startup documentation.
+  \item Performed process design, simulation, equipment sizing and rating, and hydraulic and control valve calculations using Aspen Plus, Aspen HYSYS, Aspen EDR, and HTRI.
+\end{bullets}
+
+%----------- CERTIFICATIONS -----------
+\needspace{6\baselineskip}
+\section{Certifications and Professional Training}
+\begin{bullets}
+  \item \textbf{Aspen HYSYS Master User Certificate} \textbar{} AspenTech University
+  \item \textbf{Aspen Plus Expert User Certificate} \textbar{} AspenTech University
+  \item \textbf{Process Design Engineering and Advanced Software Training} \textbar{} Converge Engineering
+  \item \textbf{Flare Study and Safety Analysis} \textbar{} ChemKlub India
+\end{bullets}
+
+%----------- SKILLS -----------
+\needspace{6\baselineskip}
+\section{Technical Skills}
+\begin{bullets}
+  \item \textbf{Process Simulation:} Aspen HYSYS, Aspen Plus, PRO/II
+  \item \textbf{Heat Exchanger Design and Rating:} Aspen EDR, HTRI
+  \item \textbf{Flare Network and Dispersion Studies:} Flare System Analyzer, UniSim Flare, SLB FlareSim
+  \item \textbf{Flow Assurance:} OLGA, Aspen HYSYS
+\end{bullets}
+
+%----------- EPC PROJECTS -----------
+\needspace{12\baselineskip}
+\section{Project Experience: EPC (Oil \& Gas, Petrochemicals, Recycling)}
+
+\company{Tecnicas Reunidas Engineers India (TR)}{March 2026 -- Present}
+  {Process Engineer (EPC)}{Bengaluru, Karnataka, India}
+
+% To add the client name, replace the subtitle with "Client: <name>"
+\entry{Infinite Loop Europe Project}{December 2026 -- Present}
+  {Large-Scale Plastics Recycling}{Germany}
+\begin{bullets}
+  \item Contribute to process engineering activities for a large-scale plastics recycling project in Europe, supporting the development of process design and engineering deliverables.
+  \item Support the preparation and review of Process Flow Diagrams (PFDs), P\&IDs, process descriptions, and process engineering documentation.
+  \item Perform process engineering calculations and review operating parameters to support process design, equipment selection, and system performance requirements.
+  \item Support process equipment engineering, including process datasheet preparation, equipment sizing inputs, and technical evaluation of vendor documentation.
+  \item Coordinate with multidisciplinary engineering teams to address process interfaces, technical queries, and design requirements throughout the engineering phase.
+  \item Participate in engineering reviews and incorporate technical comments to ensure consistency with project specifications, process requirements, and applicable design standards.
+\end{bullets}
+
+\entry{Silleno Polyethylene Project}{March 2026 -- November 2026}
+  {Client: Silleno LLP}{Atyrau, Kazakhstan}
+\begin{bullets}
+  \item Contributed to process engineering activities for a large-scale ethane cracker and polyethylene complex, supporting the engineering development of the steam cracking facility.
+  \item Developed and reviewed Process Flow Diagrams (PFDs) and P\&IDs, ensuring consistency with process design requirements, equipment configuration, and project specifications.
+  \item Performed process calculations and hydraulic assessments, including line sizing, pressure drop evaluation, and verification of process operating conditions.
+  \item Supported process equipment engineering activities, including equipment sizing, process datasheet preparation, and technical review of vendor documents.
+  \item Participated in multidisciplinary engineering coordination and technical reviews to resolve process interfaces, design discrepancies, and engineering comments.
+  \item tem Reviewed process design documents, equipment specifications and vendor technical submissions to ensure compliance with project requirements and process design criteria.
+  \item Supported process engineering reviews, technical query resolution and interdisciplinary interface coordination during engineering development and design finalisation.
+  \item Supported engineering deliverable reviews and updates in line with project engineering requirements, design development, and applicable international standards.
+\end{bullets}
+
+\:
+
+\company{Utthunga Technologies}{April 2025 -- March 2026}
+  {Process Engineer (EPC)}{Bengaluru, Karnataka, India}
+
+\entry{Flare Network Analysis (Study and Debottlenecking)}{December 2025 -- March 2026}
+  {Client: Honeywell}{MOL (Hungarian Oil Company), Budapest, Hungary}
+\begin{bullets}
+  \item Executed a comprehensive flare network analysis in collaboration with Honeywell to ensure safe and reliable flare system design, compliant with API 521 and applicable industry standards.
+  \item Performed detailed hydraulic simulations, pressure drop and backpressure analysis, relief load verification, and emergency scenario assessment to validate system adequacy under normal, upset, and emergency conditions.
+  \item Identified system bottlenecks, recommended network optimization measures including header sizing and routing improvements, and prepared detailed technical reports and calculation documents for client review and approval.
+\end{bullets}
+
+\entry{Oasis Water Project: Produced Water Desalination (FEED)}{October 2025 -- December 2025}
+  {Client: TETRA Technologies LLC, TX, USA}{Permian Basin, TX, USA}
+\begin{bullets}
+  \item Contributed to the development of an advanced hybrid desalination system, integrating membrane-based and thermal desalination technologies to improve water recovery and energy efficiency.
+  \item Performed process design, simulation, and optimization studies to evaluate system performance, recovery rates, specific energy consumption, and operational reliability across different operating scenarios.
+  \item Developed process models to analyze operating scenarios and identify opportunities for efficiency improvement and cost reduction.
+  \item Prepared PFDs, P\&IDs, Mass \& Energy Balances, and equipment datasheets, and coordinated with multidisciplinary teams to meet project performance targets.
+  \item Conducted technical feasibility assessments and supported scale-up evaluation for pilot-to-commercial deployment.
+\end{bullets}
+
+%----------- CHEMICAL PROJECTS -----------
+\needspace{12\baselineskip}
+\section{Project Experience: Chemicals (Greenfield and Brownfield)}
+
+\company{Aarti Industries Ltd.}{May 2022 -- April 2025}
+  {Process Technical Engineer (Greenfield and Brownfield Projects)}{Vapi, Gujarat, India}
+
+\entry{Sustainable Aviation Fuel (SAF) Project (250 TPD)}{October 2024 -- March 2025}
+  {Site: Greenfield, Saffron Division}{Dahej, Gujarat, India}
+\begin{bullets}
+  \item Performed process engineering activities for the 250 TPD SAF production facility, establishing the process design basis, operating parameters, and design requirements.
+  \item Developed and reviewed PFDs, Heat \& Material Balances (H\&MBs), and P\&IDs for SAF process units and associated systems.
+  \item Carried out process calculations and equipment sizing for major process equipment based on design cases, operating conditions, and process requirements.
+  \item Prepared and reviewed process datasheets, equipment design inputs, and technical specifications for integration with mechanical and other discipline deliverables.
+  \item Evaluated process operating cases and stream conditions to validate mass and energy balances and ensure consistency across process design deliverables.
+  \item Assessed process utility requirements, including heating, cooling, and service utilities, to support utility balance development and equipment design.
+  \item Reviewed process design interfaces, equipment requirements, and control provisions to ensure integration of process units and associated systems.
+  \item Participated in process design reviews and resolved technical comments in coordination with multidisciplinary engineering teams.
+\end{bullets}
+\entry{1,2,3-TCB Project (2000 TPA)}{January 2024 -- October 2024}
+  {Site: Brownfield, Nascent Division}{Vapi, Gujarat, India}
+\begin{bullets}
+  \item Executed a brownfield revamp project for 1,2,3-Trichlorobenzene (2000 TPA), covering concept, basic, and detailed engineering.
+  \item Performed process simulations of distillation columns and heat exchangers using Aspen Plus and Aspen EDR, validating separation efficiency, energy balance, and hydraulic performance.
+  \item Developed and reviewed Process Flow Diagrams (PFDs), P\&IDs, equipment lists, line lists, and utility requirements in line with plant operability and safety standards.
+  \item Prepared control philosophy and interlocks in coordination with automation teams to ensure safe startup and steady-state operation.
+  \item Supported pre-startup, commissioning, and plant startup activities, resolving operational issues and ensuring smooth handover to operations.
+\end{bullets}
+
+\entry{Sulfuric Acid Plant Revamp (760 TPD)}{April 2023 -- January 2024}
+  {Site: Brownfield, Acid Division}{Vapi, Gujarat, India}
+\begin{bullets}
+  \item Executed a brownfield revamp of a 760 TPD sulfuric acid plant in two phases: 
+  \item \textbf{Phase 1}: covering the furnace, Waste Heat Boiler (WHB), converter, and blower; and 
+  \item \textbf{Phase 2}: covering the absorber, drying tower, acid storage, stack, scrubber, and associated auxiliaries.
+  \item Prepared concept proposals and feasibility studies, developed the complete Basic Engineering Package (BEP), and supported Detailed Engineering Package (DEP) activities.
+  \item Performed process simulation and optimization, achieving up to 10\% improvement in energy efficiency through effective heat integration networks.
+  \item Actively participated in HAZOP studies, addressing operability and safety risks specific to brownfield constraints.
+  \item Supported end-to-end plant commissioning, including pre-startup checks, performance monitoring, and final handover to operations.
+\end{bullets}
+
+\entry{MCB Continuous Nitration, Column, and Crystallizer (NCB, 350 TPD)}{October 2022 -- August 2023}
+  {Site: Brownfield, Organic Division}{Vapi, Gujarat, India}
+\begin{bullets}
+  \item Executed a greenfield continuous nitration project (350 TPD), covering the complete process chain, including the nitration reactor system, separation columns, and crystallization section.
+  \item Prepared concept proposals and executed basic and detailed engineering, including technology transfer and scale-up from pilot plant to commercial operation.
+  \item Performed process simulations of distillation columns and heat exchangers using Aspen Plus and Aspen EDR; verified column hydraulics, tray/packing selection, and internals design.
+  \item Designed and reviewed major process equipment, ensuring compliance with process safety, operability, and design standards.
+  \item Developed Process Flow Diagrams (PFDs), Utility Flow Diagrams (UFDs), P\&IDs, plant layouts, equipment lists, SOPs, SOCs, and complete mass and energy balances.
+  \item Defined control philosophy and developed interlocks in coordination with automation teams for safe and stable plant operation.
+  \item Performed pre-startup and commissioning activities and conducted startup trials, followed by performance stabilization and final handover of the plant to the operations team.
+\end{bullets}
+
+\end{document}
